@@ -1,0 +1,12 @@
+[project]
+name = "mp-spark"
+version = "0.1.0"
+description = "Mindpiercer Spark plan capture utilities"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+spark = ["pyspark>=3.4"]
+databricks = ["databricks-sdk>=0.20"]
+dev = ["pytest>=8.0"]
+e2e = ["pyspark>=3.4", "pytest>=8.0"]
